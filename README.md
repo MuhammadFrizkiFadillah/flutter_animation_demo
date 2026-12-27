@@ -2,22 +2,22 @@
 
 Aplikasi demonstrasi implementasi **Animation and Transition** menggunakan Flutter dan Dart. Proyek ini dibuat untuk memenuhi tugas mata kuliah **Pemrograman Mobile II – Pertemuan 9**.
 
-## 📌 Deskripsi
+## Deskripsi
 
 Aplikasi ini menampilkan berbagai jenis animasi dan transisi pada Flutter. Pengguna dapat mencoba animasi secara langsung melalui tombol dan interaksi sentuhan.
 
-## 🎯 Tujuan
+## Tujuan
 
 Menerapkan konsep Animation and Transition pada Flutter, meliputi Implicit Animation, Explicit Animation, AnimationController, Page Transition, dan Interactive Animation.
 
-## 🛠️ Teknologi
+## Teknologi
 
 - Flutter
 - Dart
 - Visual Studio Code
 - Material Design 3
 
-## ✨ Fitur dan Implementasi
+## Fitur dan Implementasi
 
 ### 1. Implicit Animation
 
@@ -54,7 +54,7 @@ Mengimplementasikan tiga jenis transisi halaman:
 
 Menggunakan `GestureDetector` untuk merespons interaksi pengguna, seperti menekan, menahan, dan menggeser objek.
 
-## 📱 Screenshots Aplikasi
+## Screenshots Aplikasi
 
 ### 1. Dashboard
 
@@ -88,7 +88,7 @@ Menggunakan `GestureDetector` untuk merespons interaksi pengguna, seperti meneka
 
 ![Interactive Animation](screenshots/08_interactive.png)
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 1. Clone repository ini:
 
@@ -114,7 +114,7 @@ Menggunakan `GestureDetector` untuk merespons interaksi pengguna, seperti meneka
    flutter run
    ```
 
-## 📚 Kesimpulan
+## Kesimpulan
 
 Melalui proyek ini, berbagai konsep Animation and Transition pada Flutter berhasil diimplementasikan. Aplikasi dapat menampilkan animasi sederhana, animasi terkontrol, transisi antarhalaman, serta animasi interaktif berdasarkan input pengguna.
 
